@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Accounting Tax Compliance",
+  "description": "Dashboard pemantauan data real-time, visualisasi grafik interaktif, laporan keuangan, dan tenggat waktu pelaporan pajak untuk tim Akunting, Pajak, dan Compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
